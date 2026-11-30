@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-29T07:06:55.609355",
+  "genere_le": "2026-11-30T07:06:51.144213",
   "resultats": [
     {
       "nom_tournoi": "Florianopolis, Brésil, Simple Messieurs",
@@ -363,28 +363,6 @@
       "statut": "Perdu",
       "gain_net": -3.88,
       "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "Drummondville, Canada, Simple Messieurs",
-      "date_match": "2026-11-22T17:00:00.000Z",
-      "match_intitule": "Liam Draxl vs Dylan Dietrich",
-      "joueur_choisi": "Dylan Dietrich",
-      "cote_jouee": 1.45,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "Helsinki, Finlande, Simple Messieurs",
-      "date_match": "2026-11-22T11:00:00.000Z",
-      "match_intitule": "Otto Virtanen vs Toby Samuel",
-      "joueur_choisi": "Toby Samuel",
-      "cote_jouee": 2.43,
-      "mise": 3.0822375067,
-      "statut": "Gagné",
-      "gain_net": 4.41,
-      "statut_analyse": "VB_valide"
     }
   ]
 }
