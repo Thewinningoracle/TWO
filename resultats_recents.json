@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-02T09:40:38.272255",
+  "genere_le": "2026-12-03T07:07:02.796482",
   "resultats": [
     {
       "nom_tournoi": "ATP Challenger San Salvador, El Salvador Men Singles",
@@ -130,72 +130,6 @@
       "cote_jouee": 1.36,
       "mise": 0.0,
       "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "Florianopolis, Brésil, Simple Messieurs",
-      "date_match": "2026-11-25T15:25:00.000Z",
-      "match_intitule": "Johan Nikles vs Pedro Boscardin Dias",
-      "joueur_choisi": "Pedro Boscardin Dias",
-      "cote_jouee": 1.33,
-      "mise": 0.0,
-      "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "Florianopolis, Brésil, Simple Messieurs",
-      "date_match": "2026-11-25T15:05:00.000Z",
-      "match_intitule": "Nicolas Kicker vs Elmer Moller",
-      "joueur_choisi": "Elmer Moller",
-      "cote_jouee": 1.33,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Ankara, Turkiye Men Singles",
-      "date_match": "2026-11-25T10:20:00.000Z",
-      "match_intitule": "Diego Dedura vs Oleg Prihodko",
-      "joueur_choisi": "Diego Dedura",
-      "cote_jouee": 1.42,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Monastir 2, Tunisia Men Singles",
-      "date_match": "2026-11-25T10:00:00.000Z",
-      "match_intitule": "Leo Borg vs Dali Blanch",
-      "joueur_choisi": "Dali Blanch",
-      "cote_jouee": 1.35,
-      "mise": 4.1043642562,
-      "statut": "Gagné",
-      "gain_net": 1.44,
-      "statut_analyse": "VB_valide"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Monastir 2, Tunisia Men Singles",
-      "date_match": "2026-11-25T10:00:00.000Z",
-      "match_intitule": "Robert Strombachs vs Gabriel Debru",
-      "joueur_choisi": "Gabriel Debru",
-      "cote_jouee": 1.45,
-      "mise": 4.1043642562,
-      "statut": "Gagné",
-      "gain_net": 1.85,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Ankara, Turkiye Men Singles",
-      "date_match": "2026-11-25T09:10:00.000Z",
-      "match_intitule": "Matthew William Donald vs Robin Catry",
-      "joueur_choisi": "Matthew William Donald",
-      "cote_jouee": 1.5,
-      "mise": 0.0,
-      "statut": "Gagné",
       "gain_net": 0.0,
       "statut_analyse": "Pas_de_value"
     }
