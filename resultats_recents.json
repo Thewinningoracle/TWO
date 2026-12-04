@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T07:07:02.796482",
+  "genere_le": "2026-12-04T07:06:43.927539",
   "resultats": [
     {
       "nom_tournoi": "ATP Challenger San Salvador, El Salvador Men Singles",
@@ -99,39 +99,6 @@
       "statut": "Gagné",
       "gain_net": 5.57,
       "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "Florianopolis, Brésil, Simple Messieurs",
-      "date_match": "2026-11-26T14:30:00.000Z",
-      "match_intitule": "Carlos Maria Zarate vs Felipe Meligeni Alves",
-      "joueur_choisi": "Felipe Meligeni Alves",
-      "cote_jouee": 1.29,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Hersonissos 4, Greece Men Singles",
-      "date_match": "2026-11-26T10:20:00.000Z",
-      "match_intitule": "Ryan Peniston vs Ioannis Xilas",
-      "joueur_choisi": "Ryan Peniston",
-      "cote_jouee": 2.32,
-      "mise": 0.0,
-      "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "Playford City, Australie, Simple Messieurs",
-      "date_match": "2026-11-26T00:30:00.000Z",
-      "match_intitule": "Jason Kubler vs Carl Emil Overbeck",
-      "joueur_choisi": "Jason Kubler",
-      "cote_jouee": 1.36,
-      "mise": 0.0,
-      "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
     }
   ]
 }
