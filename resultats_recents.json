@@ -1,6 +1,138 @@
 {
-  "genere_le": "2026-12-08T07:07:30.223665",
+  "genere_le": "2026-12-09T07:07:15.130011",
   "resultats": [
+    {
+      "nom_tournoi": "ATP Challenger La Paz, Bolivia Men Singles",
+      "date_match": "2026-12-08T18:00:00.000Z",
+      "match_intitule": "Valerio Aboian vs Murkel Dellien",
+      "joueur_choisi": "Valerio Aboian",
+      "cote_jouee": 1.53,
+      "mise": 4.1113642562,
+      "statut": "Gagné",
+      "gain_net": 2.18,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T13:30:00.000Z",
+      "match_intitule": "Ioannis Xilas vs Juan Cruz Martin Manzano",
+      "joueur_choisi": "Ioannis Xilas",
+      "cote_jouee": 1.43,
+      "mise": 0.0,
+      "statut": "Perdu",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T13:30:00.000Z",
+      "match_intitule": "Daniel Jade vs Florian Broska",
+      "joueur_choisi": "Florian Broska",
+      "cote_jouee": 2.63,
+      "mise": 4.1113642562,
+      "statut": "Gagné",
+      "gain_net": 6.7,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Copenhagen, Denmark Men Singles",
+      "date_match": "2026-12-08T12:30:00.000Z",
+      "match_intitule": "Michael Geerts vs Johannus Monday",
+      "joueur_choisi": "Johannus Monday",
+      "cote_jouee": 1.38,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T12:20:00.000Z",
+      "match_intitule": "Eliakim Coulibaly vs Duje Ajdukovic",
+      "joueur_choisi": "Eliakim Coulibaly",
+      "cote_jouee": 1.87,
+      "mise": 4.1113642562,
+      "statut": "Annulé",
+      "gain_net": 0.0,
+      "statut_analyse": "VB_valide"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T11:10:00.000Z",
+      "match_intitule": "Lorenzo Carboni vs Filip Misolic",
+      "joueur_choisi": "Filip Misolic",
+      "cote_jouee": 1.38,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_valide"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T11:10:00.000Z",
+      "match_intitule": "Giorgio Tabacco vs Robin Bertrand",
+      "joueur_choisi": "Giorgio Tabacco",
+      "cote_jouee": 1.67,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T11:10:00.000Z",
+      "match_intitule": "Oleksandr Ovcharenko vs Fausto Tabacco",
+      "joueur_choisi": "Oleksandr Ovcharenko",
+      "cote_jouee": 1.47,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-08T11:10:00.000Z",
+      "match_intitule": "John Sperle vs Petr Brunclik",
+      "joueur_choisi": "Petr Brunclik",
+      "cote_jouee": 1.28,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Copenhagen, Denmark Men Singles",
+      "date_match": "2026-12-08T10:10:00.000Z",
+      "match_intitule": "Buvaysar Gadamauri vs Geoffrey Blancaneaux",
+      "joueur_choisi": "Buvaysar Gadamauri",
+      "cote_jouee": 1.72,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-08T10:00:00.000Z",
+      "match_intitule": "Felix Balshaw vs Luca Potenza",
+      "joueur_choisi": "Felix Balshaw",
+      "cote_jouee": 1.49,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-08T10:00:00.000Z",
+      "match_intitule": "Antoine Ghibaudo vs Jelle Sels",
+      "joueur_choisi": "Antoine Ghibaudo",
+      "cote_jouee": 1.48,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
     {
       "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
       "date_match": "2026-12-08T09:00:00.000Z",
@@ -11,6 +143,28 @@
       "statut": "Annulé",
       "gain_net": 0.0,
       "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Nonthaburi 3, Thailand Men Singles",
+      "date_match": "2026-12-08T08:30:00.000Z",
+      "match_intitule": "Naoya Honda vs Koki Matsuda",
+      "joueur_choisi": "Naoya Honda",
+      "cote_jouee": 1.76,
+      "mise": 4.1113642562,
+      "statut": "Gagné",
+      "gain_net": 3.12,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Nonthaburi 3, Thailand Men Singles",
+      "date_match": "2026-12-08T07:20:00.000Z",
+      "match_intitule": "Kasidit Samrej vs Luca Castelnuovo",
+      "joueur_choisi": "Luca Castelnuovo",
+      "cote_jouee": 2.23,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_valide"
     }
   ]
 }
