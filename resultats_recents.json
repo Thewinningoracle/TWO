@@ -1,6 +1,105 @@
 {
-  "genere_le": "2026-12-09T07:07:15.130011",
+  "genere_le": "2026-12-10T07:07:37.188945",
   "resultats": [
+    {
+      "nom_tournoi": "Finales NextGen, Simple Messieurs",
+      "date_match": "2026-12-09T19:40:00.000Z",
+      "match_intitule": "Martin Landaluce vs Joel Schwaerzler",
+      "joueur_choisi": "Martin Landaluce",
+      "cote_jouee": 1.5,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "Finales NextGen, Simple Messieurs",
+      "date_match": "2026-12-09T18:30:00.000Z",
+      "match_intitule": "Federico Cina vs Darwin Blanch",
+      "joueur_choisi": "Federico Cina",
+      "cote_jouee": 1.88,
+      "mise": 0.0,
+      "statut": "Perdu",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Copenhagen, Denmark Men Singles",
+      "date_match": "2026-12-09T16:00:00.000Z",
+      "match_intitule": "Elmer Moller vs Olle Wallin",
+      "joueur_choisi": "Elmer Moller",
+      "cote_jouee": 1.41,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "Finales NextGen, Simple Messieurs",
+      "date_match": "2026-12-09T14:10:00.000Z",
+      "match_intitule": "Rei Sakamoto vs Jan Kumstat",
+      "joueur_choisi": "Rei Sakamoto",
+      "cote_jouee": 1.47,
+      "mise": 0.0,
+      "statut": "Perdu",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "Rio de Janeiro, Brésil, Simple Messieurs",
+      "date_match": "2026-12-09T14:10:00.000Z",
+      "match_intitule": "Lorenzo Joaquin Rodriguez vs Eduardo Ribeiro",
+      "joueur_choisi": "Eduardo Ribeiro",
+      "cote_jouee": 1.44,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-09T12:20:00.000Z",
+      "match_intitule": "Ivan Ivanov vs Peter Makk",
+      "joueur_choisi": "Peter Makk",
+      "cote_jouee": 2.04,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-09T11:10:00.000Z",
+      "match_intitule": "Daniel Siniakov vs Oskari Paldanius",
+      "joueur_choisi": "Daniel Siniakov",
+      "cote_jouee": 1.91,
+      "mise": 4.1113642562,
+      "statut": "Perdu",
+      "gain_net": -4.11,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Nonthaburi 3, Thailand Men Singles",
+      "date_match": "2026-12-09T03:00:00.000Z",
+      "match_intitule": "Moerani Bouzige vs Ognjen Milic",
+      "joueur_choisi": "Ognjen Milic",
+      "cote_jouee": 1.35,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger La Paz, Bolivia Men Singles",
+      "date_match": "2026-12-08T18:00:00.000Z",
+      "match_intitule": "Alex Hernandez vs Luciano Emanuel Ambrogi",
+      "joueur_choisi": "Luciano Emanuel Ambrogi",
+      "cote_jouee": 1.46,
+      "mise": 4.1113642562,
+      "statut": "Gagné",
+      "gain_net": 1.89,
+      "statut_analyse": "VB_suspect"
+    },
     {
       "nom_tournoi": "ATP Challenger La Paz, Bolivia Men Singles",
       "date_match": "2026-12-08T18:00:00.000Z",
