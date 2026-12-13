@@ -1,6 +1,72 @@
 {
-  "genere_le": "2026-12-12T10:24:02.388407",
+  "genere_le": "2026-12-13T07:07:15.217159",
   "resultats": [
+    {
+      "nom_tournoi": "Rio de Janeiro, Brésil, Simple Messieurs",
+      "date_match": "2026-12-12T14:00:00.000Z",
+      "match_intitule": "Gonzalo Villanueva vs Federico Agustin Gomez",
+      "joueur_choisi": "Federico Agustin Gomez",
+      "cote_jouee": 1.71,
+      "mise": 0.0,
+      "statut": "Annulé",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Copenhagen, Denmark Men Singles",
+      "date_match": "2026-12-12T11:30:00.000Z",
+      "match_intitule": "Daniel Rincon vs Johannus Monday",
+      "joueur_choisi": "Daniel Rincon",
+      "cote_jouee": 1.83,
+      "mise": 0.0,
+      "statut": "Perdu",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-12T11:10:00.000Z",
+      "match_intitule": "Felix Balshaw vs Pavel Lagutin",
+      "joueur_choisi": "Felix Balshaw",
+      "cote_jouee": 1.48,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-12T11:10:00.000Z",
+      "match_intitule": "Max Wiskandt vs Lui Maxted",
+      "joueur_choisi": "Lui Maxted",
+      "cote_jouee": 1.34,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-12T10:00:00.000Z",
+      "match_intitule": "Karim Bennani vs Roberto Carballes Baena",
+      "joueur_choisi": "Roberto Carballes Baena",
+      "cote_jouee": 1.46,
+      "mise": 3.7003642562,
+      "statut": "Gagné",
+      "gain_net": 1.7,
+      "statut_analyse": "VB_suspect"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-12T10:00:00.000Z",
+      "match_intitule": "Ivan Ivanov vs Milos Karol",
+      "joueur_choisi": "Milos Karol",
+      "cote_jouee": 1.63,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
     {
       "nom_tournoi": "Finales NextGen, Simple Messieurs",
       "date_match": "2026-12-11T14:10:00.000Z",
