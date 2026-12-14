@@ -1,6 +1,39 @@
 {
-  "genere_le": "2026-12-13T07:07:15.217159",
+  "genere_le": "2026-12-14T07:07:44.149702",
   "resultats": [
+    {
+      "nom_tournoi": "Rio de Janeiro, Brésil, Simple Messieurs",
+      "date_match": "2026-12-13T14:00:00.000Z",
+      "match_intitule": "Oriol Roca Batalla vs Gonzalo Villanueva",
+      "joueur_choisi": "Oriol Roca Batalla",
+      "cote_jouee": 1.48,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
+      "date_match": "2026-12-13T11:00:00.000Z",
+      "match_intitule": "Felix Balshaw vs Roberto Carballes Baena",
+      "joueur_choisi": "Felix Balshaw",
+      "cote_jouee": 1.57,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
+      "date_match": "2026-12-13T10:00:00.000Z",
+      "match_intitule": "Milos Karol vs Lui Maxted",
+      "joueur_choisi": "Lui Maxted",
+      "cote_jouee": 1.54,
+      "mise": 3.7003642562,
+      "statut": "Gagné",
+      "gain_net": 2.0,
+      "statut_analyse": "VB_valide"
+    },
     {
       "nom_tournoi": "Rio de Janeiro, Brésil, Simple Messieurs",
       "date_match": "2026-12-12T14:00:00.000Z",
