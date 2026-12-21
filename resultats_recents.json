@@ -1,6 +1,28 @@
 {
-  "genere_le": "2026-12-20T07:09:32.869703",
+  "genere_le": "2026-12-21T07:09:42.341091",
   "resultats": [
+    {
+      "nom_tournoi": "Blumenau, Brésil, Simple Messieurs",
+      "date_match": "2026-12-20T14:00:00.000Z",
+      "match_intitule": "Oriol Roca Batalla vs Nicolas Kicker",
+      "joueur_choisi": "Oriol Roca Batalla",
+      "cote_jouee": 1.55,
+      "mise": 0.0,
+      "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
+      "date_match": "2026-12-20T10:00:00.000Z",
+      "match_intitule": "Svyatoslav Gulin vs Giorgio Tabacco",
+      "joueur_choisi": "Giorgio Tabacco",
+      "cote_jouee": 1.91,
+      "mise": 3.6103460434,
+      "statut": "Gagné",
+      "gain_net": 3.29,
+      "statut_analyse": "VB_suspect"
+    },
     {
       "nom_tournoi": "Blumenau, Brésil, Simple Messieurs",
       "date_match": "2026-12-18T17:00:00.000Z",
@@ -9,6 +31,17 @@
       "cote_jouee": 1.55,
       "mise": 0.0,
       "statut": "Gagné",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
+      "date_match": "2026-12-18T16:00:00.000Z",
+      "match_intitule": "Alex Hernandez vs Alan Magadan",
+      "joueur_choisi": "Alan Magadan",
+      "cote_jouee": 1.74,
+      "mise": 0.0,
+      "statut": "Perdu",
       "gain_net": 0.0,
       "statut_analyse": "Pas_de_value"
     },
@@ -73,6 +106,17 @@
       "match_intitule": "Billy Harris vs Ognjen Milic",
       "joueur_choisi": "Billy Harris",
       "cote_jouee": 1.84,
+      "mise": 0.0,
+      "statut": "Perdu",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
+    {
+      "nom_tournoi": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
+      "date_match": "2026-12-17T03:30:00.000Z",
+      "match_intitule": "Hayato Matsuoka vs Max Purcell",
+      "joueur_choisi": "Max Purcell",
+      "cote_jouee": 1.3,
       "mise": 0.0,
       "statut": "Perdu",
       "gain_net": 0.0,
@@ -242,39 +286,6 @@
       "statut": "Gagné",
       "gain_net": 0.0,
       "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "Rio de Janeiro, Brésil, Simple Messieurs",
-      "date_match": "2026-12-13T14:00:00.000Z",
-      "match_intitule": "Oriol Roca Batalla vs Gonzalo Villanueva",
-      "joueur_choisi": "Oriol Roca Batalla",
-      "cote_jouee": 1.48,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Monastir 3, Tunisia Men Singles",
-      "date_match": "2026-12-13T11:00:00.000Z",
-      "match_intitule": "Felix Balshaw vs Roberto Carballes Baena",
-      "joueur_choisi": "Felix Balshaw",
-      "cote_jouee": 1.57,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Trnava 2, Slovakia Men Singles",
-      "date_match": "2026-12-13T10:00:00.000Z",
-      "match_intitule": "Milos Karol vs Lui Maxted",
-      "joueur_choisi": "Lui Maxted",
-      "cote_jouee": 1.54,
-      "mise": 3.7003642562,
-      "statut": "Gagné",
-      "gain_net": 2.0,
-      "statut_analyse": "VB_valide"
     }
   ]
 }
