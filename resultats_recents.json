@@ -1,6 +1,17 @@
 {
-  "genere_le": "2026-12-21T07:09:42.341091",
+  "genere_le": "2026-12-23T07:07:22.101695",
   "resultats": [
+    {
+      "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
+      "date_match": "2026-12-20T16:00:00.000Z",
+      "match_intitule": "Mateus Alves vs Juan Pablo Ficovich",
+      "joueur_choisi": "Mateus Alves",
+      "cote_jouee": 1.94,
+      "mise": 0.0,
+      "statut": "Perdu",
+      "gain_net": 0.0,
+      "statut_analyse": "Pas_de_value"
+    },
     {
       "nom_tournoi": "Blumenau, Brésil, Simple Messieurs",
       "date_match": "2026-12-20T14:00:00.000Z",
@@ -165,127 +176,6 @@
       "statut": "Perdu",
       "gain_net": -3.8,
       "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
-      "date_match": "2026-12-15T16:10:00.000Z",
-      "match_intitule": "Murkel Dellien vs Luciano Emanuel Ambrogi",
-      "joueur_choisi": "Luciano Emanuel Ambrogi",
-      "cote_jouee": 1.5,
-      "mise": 3.8003642562,
-      "statut": "Gagné",
-      "gain_net": 1.9,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
-      "date_match": "2026-12-15T15:00:00.000Z",
-      "match_intitule": "Franco Agamenone vs Alex Hernandez",
-      "joueur_choisi": "Franco Agamenone",
-      "cote_jouee": 1.37,
-      "mise": 3.8003642562,
-      "statut": "Perdu",
-      "gain_net": -3.8003642562,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-15T13:40:00.000Z",
-      "match_intitule": "Alec Deckers vs Remy Bertola",
-      "joueur_choisi": "Alec Deckers",
-      "cote_jouee": 2.08,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-15T12:30:00.000Z",
-      "match_intitule": "Hugo Grenier vs Federico Iannaccone",
-      "joueur_choisi": "Hugo Grenier",
-      "cote_jouee": 1.5,
-      "mise": 3.8003642562,
-      "statut": "Perdu",
-      "gain_net": -3.8003642562,
-      "statut_analyse": "VB_valide"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-15T11:20:00.000Z",
-      "match_intitule": "Oleksii Krutykh vs Daniel Rincon",
-      "joueur_choisi": "Daniel Rincon",
-      "cote_jouee": 1.3,
-      "mise": 3.8003642562,
-      "statut": "Gagné",
-      "gain_net": 1.14,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
-      "date_match": "2026-12-15T09:25:00.000Z",
-      "match_intitule": "Billy Harris vs Josip Simundza",
-      "joueur_choisi": "Billy Harris",
-      "cote_jouee": 1.35,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-15T09:00:00.000Z",
-      "match_intitule": "Francesco Forti vs Gabriel Debru",
-      "joueur_choisi": "Gabriel Debru",
-      "cote_jouee": 1.35,
-      "mise": 0.0,
-      "statut": "Annulé",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
-      "date_match": "2026-12-15T07:50:00.000Z",
-      "match_intitule": "Jie Cui vs Kasidit Samrej",
-      "joueur_choisi": "Jie Cui",
-      "cote_jouee": 1.6,
-      "mise": 0.0,
-      "statut": "Annulé",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-14T12:30:00.000Z",
-      "match_intitule": "Federico Arnaboldi vs Benjamin Willwerth",
-      "joueur_choisi": "Benjamin Willwerth",
-      "cote_jouee": 1.8,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-14T09:00:00.000Z",
-      "match_intitule": "Federico Iannaccone vs Martin Borisiouk",
-      "joueur_choisi": "Martin Borisiouk",
-      "cote_jouee": 1.61,
-      "mise": 3.7003642562,
-      "statut": "Perdu",
-      "gain_net": -3.7,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
-      "date_match": "2026-12-14T06:45:00.000Z",
-      "match_intitule": "Florent Bax vs Thijs Boogaard",
-      "joueur_choisi": "Thijs Boogaard",
-      "cote_jouee": 2.16,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
     }
   ]
 }
