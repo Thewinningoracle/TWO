@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-23T07:07:22.101695",
+  "genere_le": "2026-12-24T07:07:46.927732",
   "resultats": [
     {
       "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
@@ -132,50 +132,6 @@
       "statut": "Perdu",
       "gain_net": 0.0,
       "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-16T12:30:00.000Z",
-      "match_intitule": "Loann Massard vs Giorgio Tabacco",
-      "joueur_choisi": "Giorgio Tabacco",
-      "cote_jouee": 1.53,
-      "mise": 3.8003642562,
-      "statut": "Gagné",
-      "gain_net": 2.01,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-16T11:20:00.000Z",
-      "match_intitule": "Benjamin Willwerth vs Buvaysar Gadamauri",
-      "joueur_choisi": "Buvaysar Gadamauri",
-      "cote_jouee": 1.34,
-      "mise": 3.8003642562,
-      "statut": "Gagné",
-      "gain_net": 1.29,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-16T10:10:00.000Z",
-      "match_intitule": "Gabriel Debru vs Matisse Bobichon",
-      "joueur_choisi": "Gabriel Debru",
-      "cote_jouee": 1.4,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-16T09:00:00.000Z",
-      "match_intitule": "Leonardo Rossi vs Antoine Ghibaudo",
-      "joueur_choisi": "Antoine Ghibaudo",
-      "cote_jouee": 1.36,
-      "mise": 3.8003642562,
-      "statut": "Perdu",
-      "gain_net": -3.8,
-      "statut_analyse": "VB_suspect"
     }
   ]
 }
