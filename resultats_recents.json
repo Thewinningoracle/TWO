@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-24T07:07:46.927732",
+  "genere_le": "2026-12-25T07:07:24.227582",
   "resultats": [
     {
       "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
@@ -75,61 +75,6 @@
       "cote_jouee": 1.61,
       "mise": 0.0,
       "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-17T11:20:00.000Z",
-      "match_intitule": "Stefano Travaglia vs Oliver Bonding",
-      "joueur_choisi": "Stefano Travaglia",
-      "cote_jouee": 1.4,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-17T10:10:00.000Z",
-      "match_intitule": "Juan Cruz Martin Manzano vs Alec Deckers",
-      "joueur_choisi": "Alec Deckers",
-      "cote_jouee": 1.47,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-17T09:00:00.000Z",
-      "match_intitule": "Federico Iannaccone vs Alejo Sanchez Quilez",
-      "joueur_choisi": "Alejo Sanchez Quilez",
-      "cote_jouee": 1.68,
-      "mise": 3.8003642562,
-      "statut": "Gagné",
-      "gain_net": 2.58,
-      "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
-      "date_match": "2026-12-17T03:30:00.000Z",
-      "match_intitule": "Billy Harris vs Ognjen Milic",
-      "joueur_choisi": "Billy Harris",
-      "cote_jouee": 1.84,
-      "mise": 0.0,
-      "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
-      "date_match": "2026-12-17T03:30:00.000Z",
-      "match_intitule": "Hayato Matsuoka vs Max Purcell",
-      "joueur_choisi": "Max Purcell",
-      "cote_jouee": 1.3,
-      "mise": 0.0,
-      "statut": "Perdu",
       "gain_net": 0.0,
       "statut_analyse": "Pas_de_value"
     }
