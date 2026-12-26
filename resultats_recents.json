@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-25T07:07:24.227582",
+  "genere_le": "2026-12-26T07:07:51.437772",
   "resultats": [
     {
       "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
@@ -33,50 +33,6 @@
       "statut": "Gagné",
       "gain_net": 3.29,
       "statut_analyse": "VB_suspect"
-    },
-    {
-      "nom_tournoi": "Blumenau, Brésil, Simple Messieurs",
-      "date_match": "2026-12-18T17:00:00.000Z",
-      "match_intitule": "Oriol Roca Batalla vs Eduardo Ribeiro",
-      "joueur_choisi": "Oriol Roca Batalla",
-      "cote_jouee": 1.55,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
-      "date_match": "2026-12-18T16:00:00.000Z",
-      "match_intitule": "Alex Hernandez vs Alan Magadan",
-      "joueur_choisi": "Alan Magadan",
-      "cote_jouee": 1.74,
-      "mise": 0.0,
-      "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-18T11:20:00.000Z",
-      "match_intitule": "Stefano Travaglia vs Alejo Sanchez Quilez",
-      "joueur_choisi": "Stefano Travaglia",
-      "cote_jouee": 1.42,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-18T09:00:00.000Z",
-      "match_intitule": "Gabriel Debru vs Alec Deckers",
-      "joueur_choisi": "Gabriel Debru",
-      "cote_jouee": 1.61,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
     }
   ]
 }
