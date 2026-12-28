@@ -1,38 +1,4 @@
 {
-  "genere_le": "2026-12-27T07:07:36.910599",
-  "resultats": [
-    {
-      "nom_tournoi": "ATP Challenger La Paz 2, Bolivia Men Singles",
-      "date_match": "2026-12-20T16:00:00.000Z",
-      "match_intitule": "Mateus Alves vs Juan Pablo Ficovich",
-      "joueur_choisi": "Mateus Alves",
-      "cote_jouee": 1.94,
-      "mise": 0.0,
-      "statut": "Perdu",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "Blumenau, Brésil, Simple Messieurs",
-      "date_match": "2026-12-20T14:00:00.000Z",
-      "match_intitule": "Oriol Roca Batalla vs Nicolas Kicker",
-      "joueur_choisi": "Oriol Roca Batalla",
-      "cote_jouee": 1.55,
-      "mise": 0.0,
-      "statut": "Gagné",
-      "gain_net": 0.0,
-      "statut_analyse": "Pas_de_value"
-    },
-    {
-      "nom_tournoi": "ATP Challenger Guanzate, Italy Men Singles",
-      "date_match": "2026-12-20T10:00:00.000Z",
-      "match_intitule": "Svyatoslav Gulin vs Giorgio Tabacco",
-      "joueur_choisi": "Giorgio Tabacco",
-      "cote_jouee": 1.91,
-      "mise": 3.6103460434,
-      "statut": "Gagné",
-      "gain_net": 3.29,
-      "statut_analyse": "VB_suspect"
-    }
-  ]
+  "genere_le": "2026-12-28T07:07:22.398331",
+  "resultats": []
 }
